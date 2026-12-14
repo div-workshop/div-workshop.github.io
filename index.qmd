@@ -63,12 +63,12 @@ The *tentative* schedule is as follows:
 |-----:|:------------------------------------------------|
 | 8:30 | *Light breakfast & social* |
 | 9:15 | **Intro and vision building** <br> From the organizers |
-| 9:30 | **“Moonshot” talks** <br> 15-minute talk + 10-minute Q&A × 3 speakers <br> Topics and speakers TBA |
+| 9:30 | **“Moonshot” talks** --- Speakers: [Fabio Miranda](https://fmiranda.me/), [Angus Forbes](https://angusforbes.com/), [Joseph Insley](https://www.alcf.anl.gov/about/people/joseph-insley) <br> 15-minute talk + 10-minute Q&A × 3 speakers |
 | 10:45 | *Break* |
 | 11:00 | **Lightning talks** <br> 1-minute talks advertising posters |
 | 11:30 | **Poster session** |
 | 12:30 | *Lunch* |
-| 1:30 | **Panel** <br> Topic and panelists TBA |
+| 1:30 | **Panel** --- Topic: How is AI changing human-data interaction as a discipline? <br> Panelists: [David Lenz](https://www.anl.gov/profile/david-lenz), [Anthony Perritano](https://www.linkedin.com/in/aperritano/), [Eero Dunham](https://www.linkedin.com/in/eero-dunham/) <br>  Moderator: [Victor Mateevitsi](https://www.vmateevitsi.com) |
 | 2:30 | *Break* |
 | 2:45 | **Unconference idea selection** <br> Any attendee can propose a topic throughout the day, then all attendees select topics and split into groups by interest. |
 | 3:00 | **Unconference mini-workshops** <br> As selected in the previous session. |
